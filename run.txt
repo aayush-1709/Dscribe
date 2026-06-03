@@ -1,0 +1,7 @@
+Frontend (from frontend directory)
+npm run dev
+
+
+Backend ( from main directory)
+uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
